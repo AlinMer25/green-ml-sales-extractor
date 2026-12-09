@@ -1,0 +1,17 @@
+# --- Secretos: nunca al repo
+.env
+ml_tokens/
+secrets/
+*.secret.json
+credentials*.json
+service-account*.json
+
+# --- Datos reales y salidas locales
+data/raw/
+data/private/
+*.xlsx
+
+# --- Python y entorno
+__pycache__/
+.venv/
+.pytest_cache/
