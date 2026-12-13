@@ -10,7 +10,7 @@ Este repositorio es público. Nunca se commitea:
 
 Cómo se trabaja:
 
-- La configuración real vive en `.env` / `config.local.yaml` (ignorados).
+- La configuración real vive en `.env` / `config.yaml` (ignorados).
   El repo incluye solo plantillas `*.example`.
 - Los fixtures de prueba son sintéticos.
 - Antes de cada commit: `git status` y `git diff --staged` para revisar qué entra.

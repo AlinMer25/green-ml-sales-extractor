@@ -15,3 +15,7 @@ data/private/
 __pycache__/
 .venv/
 .pytest_cache/
+
+# --- Configuración real (la plantilla config.example.yaml sí va al repo)
+config.yaml
+config.local.yaml
